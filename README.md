@@ -25,7 +25,17 @@ I am studying for an MSc in Computer Science at Woolf, through Scaler Neovarsity
 
 </details>
 
-## What I am building at TECHOUL
+## About TECHOUL
+
+**Creativity Meets Technology.** TECHOUL is a multidisciplinary digital agency. It works with two kinds of people: owners who want to take an existing business further, and anyone who wants an app or website of their own.
+
+- **Websites and apps:** design and development, from first idea to working product
+- **Branding, video and digital marketing:** the creative work that gets a product noticed
+- **Our own software:** the apps below, designed and built in house
+
+To hire TECHOUL, [message the team on LinkedIn](https://www.linkedin.com/company/techoul/).
+
+### Apps we are building
 
 <img src="./assets/apps.svg" width="100%" alt="S.PRO Video Editor, S.Pro Video Checker, S.PRO 3D, PICFOLIO, EasyZip, TASQ, RIVO and WELFY">
 
