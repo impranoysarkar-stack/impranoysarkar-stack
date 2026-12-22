@@ -1,4 +1,7 @@
-<p align="center"><img src="./assets/header.svg" width="100%" alt="Pranoy Sarkar, cinematographer who builds software. Bengaluru, India."></p>
+<picture>
+<source media="(prefers-reduced-motion: reduce)" srcset="./assets/header.svg">
+<img src="./assets/hero.webp" width="100%" alt="Pranoy Sarkar, cinematographer who builds software. A 3D cinema camera comes apart in mid air. Light passes through its lenses into an AI chip, which builds a video app on a screen.">
+</picture>
 
 <p align="center">
 <a href="https://www.linkedin.com/in/pranoy-sarkar91"><img src="./assets/connect.svg" height="48" alt="Connect with me on LinkedIn"></a>&nbsp;&nbsp;
