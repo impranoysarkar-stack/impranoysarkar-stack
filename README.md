@@ -141,13 +141,14 @@ These are our own products, shown with sample data. Open any one to see what it 
 <tr>
 <td width="50%" valign="top">
 <img src="./assets/work/pixu.webp" width="100%" alt="PIXU screens">
-<p><b>PIXU</b><br>A 3D kitten that lives on your desktop, asks for fish and falls asleep when you do.</p>
+<p><b>PIXU</b><br>Your AI desktop pet. PIXU keeps you company while you work, so long days never get boring.</p>
 <details>
 <summary>What it does</summary>
 <ul>
-<li>Reacts to clicks, double-clicks and dragging</li>
-<li>Has its own voice, food and house</li>
-<li>Call it by name, if you switch that on</li>
+<li>Plays with you on short breaks: pet it, make it jump, carry it around</li>
+<li>Meows for milk or fish every hour, a small reason to look up from the screen</li>
+<li>Goes home and sleeps when you step away, and comes out happy when you return</li>
+<li>Can learn to answer to its name and look for you when you are away</li>
 <li>Camera and microphone stay off until you allow them</li>
 </ul>
 <p>Runs on: Mac</p>
